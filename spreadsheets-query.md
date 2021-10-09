@@ -1,10 +1,13 @@
 ```
+// カロリーが500未満かつ"丼"で終わる名前の食べ物を名前順に並べ、配列形式で取得する。
+
 sq.open("Spreadsheet-ID", "FoodsSheet")
   .select(["name", "genre", "calorie"])
-  .where(sq.numberLessThan("calorie", 500))
+  .where(sq.And([
+    sq.numberLessThan("calorie", 500)),
+    sq.stringEndsWith("name","丼")
+  ])
   .asc("name")
-  .limit(20)
-  .offset(50)
   .arrays()
 ```
 * Spreadsheetにある情報をSQLと似た様式で抽出、削除、追加できるGASのライブラリ。
