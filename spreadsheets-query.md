@@ -13,3 +13,4 @@ sq.open("Spreadsheet-ID", "FoodsSheet")
 * 情報の削除には一般的な線形探索を用いる。
 * 情報の追加にはSpreadsheet Serviceの関数をそのまま使う。
 * これらのコードはWebpackを用いてGAS上で実行可能なコードに変換と集約をした後、一般公開する。一般公開すると、他のGASプロジェクトから本ライブラリを使用できる。
+
