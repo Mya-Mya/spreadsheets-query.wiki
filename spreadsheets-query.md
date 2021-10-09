@@ -18,3 +18,6 @@ sq.open("Spreadsheet-ID", "FoodsSheet")
 * 情報の追加にはSpreadsheet Serviceの関数をそのまま使う。
 * これらのコードはWebpackを用いてGAS上で実行可能なコードに変換と集約をした後、Mya-MyaのGASにデプロイし、一般公開を行う。
 
+# 既存の議論
+* カラム名を指定(例:"name"、"genre")→カラムID(例:"A"、"B")の変換をするために少し時間がかかる。
+カラムIDを直接指定できるようにすべきではないか？
