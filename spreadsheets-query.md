@@ -2,12 +2,12 @@
 sq.open("Spreadsheet-ID", "FoodsSheet")
   .select(["name", "genre", "calorie"])
   .where(sq.numberLessThan("calorie", 500))
-  .orderby("+name")
+  .asc("name")
   .limit(20)
+  .offset(50)
   .arrays()
 ```
-* GASのライブラリ。
-* Spreadsheetにある情報をSQLと似た様式で抽出、削除、追加できるライブラリ。
+* Spreadsheetにある情報をSQLと似た様式で抽出、削除、追加できるGASのライブラリ。
 * いわゆる「SQLインジェクション」を防ぐため、「WHERE句」はオブジェクト指向プログラミングにより構築をする。悪意のあるコードが混入しないような仕組みを設ける。
 * 情報の抽出には[The Google Visualization API Query Language](https://developers.google.com/chart/interactive/docs/querylanguage)を用いる。
 同言語のコードを記述した[QUERY関数](https://support.google.com/docs/answer/3093343?hl=ja)を一時的にSpreadsheet上に貼り付け、その結果を読み取るという仕組み。
