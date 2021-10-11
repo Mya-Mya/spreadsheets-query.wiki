@@ -10,6 +10,12 @@ sq.open("Spreadsheet-ID", "FoodsSheet")
   .asc("name")
   .arrays()
 ```
+# リンク集
+[開発状況](https://github.com/Mya-Mya/spreadsheets-query/wiki/dev%E3%83%96%E3%83%A9%E3%83%B3%E3%83%81%E3%81%A8%E9%96%8B%E7%99%BA%E4%BA%88%E5%AE%9A)
+
+[使い方](https://github.com/Mya-Mya/spreadsheets-query/wiki/%E4%BD%BF%E3%81%84%E6%96%B9)
+
+# 目指すものと特徴
 * Spreadsheetにある情報をSQLと似た様式で抽出、削除、追加できるGASのライブラリ。
 * いわゆる「SQLインジェクション」を防ぐため、「WHERE句」はオブジェクト指向プログラミングにより構築をする。悪意のあるコードが混入しないような仕組みを設ける。
 * 情報の抽出には[The Google Visualization API Query Language](https://developers.google.com/chart/interactive/docs/querylanguage)を用いる。
