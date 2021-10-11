@@ -1,4 +1,4 @@
-# dev2
+# 予定|dev2
 **データの操作の種類やアルゴリズムをチェーンメソッドで選択できるようなポータルAPIを整備する。**
 
 関数呼び出しの選択肢
@@ -14,10 +14,10 @@
       * `selectIf([any]->boolean)` : 関数を用いてデータを抽出する。
       * `deleteIf([any]->boolean)` : 関数を用いてデータを削除する。
 
-# ✍🏻dev1
+# [進行中|dev1](https://github.com/Mya-Mya/spreadsheets-query/tree/dev1)
 **線形探索を用いてデータを抽出 / 削除する`linearsearch`を作る。**
 
 **`Querylang07`によるデータの抽出の結果を`SelectResult`型にする。**
 
-# dev0
+# [終了|dev0](https://github.com/Mya-Mya/spreadsheets-query/tree/dev0)
 **QUERY関数を用いてデータを抽出するquerylang07を作る。**
