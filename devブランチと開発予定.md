@@ -17,5 +17,7 @@
 # dev1
 **線形探索を用いてデータを抽出 / 削除する`linearsearch`を作る。**
 
+**`Querylang07`によるデータの抽出の結果を`SelectResult`型にする。**
+
 # dev0
 **QUERY関数を用いてデータを抽出するquerylang07を作る。**
