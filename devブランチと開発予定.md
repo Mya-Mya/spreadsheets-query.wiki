@@ -14,7 +14,7 @@
       * `selectIf([any]->boolean)` : 関数を用いてデータを抽出する。
       * `deleteIf([any]->boolean)` : 関数を用いてデータを削除する。
 
-# dev1
+# ✍🏻dev1
 **線形探索を用いてデータを抽出 / 削除する`linearsearch`を作る。**
 
 **`Querylang07`によるデータの抽出の結果を`SelectResult`型にする。**
